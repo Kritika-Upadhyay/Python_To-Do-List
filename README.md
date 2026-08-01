@@ -113,7 +113,7 @@ This project was developed as part of the **Python Virtual Internship** provided
 
 **Kritika Upadhyay**
 
-- GitHub: https://github.com/Kritika-Upadhyay
+- GitHub: *https://github.com/Kritika-Upadhyay*
 - LinkedIn: *www.linkedin.com/in/kritika-u-131189421*
 
 ---
