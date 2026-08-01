@@ -5,6 +5,9 @@ A simple command-line **To-Do List Application** built using **Python** as part 
 This project allows users to manage their daily tasks through an interactive menu-driven interface while demonstrating the use of Python fundamentals such as functions, loops, conditional statements, lists, and file handling.
 
 ---
+## 📸 Demo Video
+
+https://github.com/user-attachments/assets/bdff3ca5-a6c3-40b8-a52d-08846c731060
 
 ## ✨ Features
 
