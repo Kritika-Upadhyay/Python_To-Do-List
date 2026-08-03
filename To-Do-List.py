@@ -17,11 +17,11 @@ def To_Do_List():
             # It's recommended to create a file named "To-Do_List.txt" for the program to work efficiently.
             with open("To-Do_List.txt", "w") as f:
                 for t in task:
-                 f.write(t + "\n")
+                    f.write(t + "\n")
 
             with open("To-Do_List.txt") as f:
-                      r = f.read()
-                      print(r)
+                r = f.read()
+                print(r)
 
         print("Tasks Added Successfully!")
 
