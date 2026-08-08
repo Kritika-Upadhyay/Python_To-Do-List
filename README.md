@@ -89,20 +89,6 @@ Through this project, I gained practical experience with:
 
 ---
 
-## 🚀 Future Improvements
-
-Some features I plan to add in the future:
-
-- Task priority (High, Medium, Low)
-- Due dates
-- Mark tasks as completed
-- Better error handling
-- Search for tasks
-- Graphical User Interface (GUI) using Tkinter
-- Store data using JSON or SQLite
-
----
-
 ## 🤝 Acknowledgement
 
 This project was developed as part of the **Python Virtual Internship** provided by **DecodeLabs**. The project helped me apply Python concepts through hands-on practice.
