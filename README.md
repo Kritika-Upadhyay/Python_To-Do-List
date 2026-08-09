@@ -47,13 +47,13 @@ Python_To_Do_List/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/Kritika-Upadhyay/Python_To_Do_List.git
+git clone https://github.com/Kritika-Upadhyay/Task-1-KritikaUpadhyay
 ```
 
 ### Navigate to the project folder
 
 ```bash
-cd Python_To_Do_List
+cd Task-1-KritikaUpadhyay
 ```
 
 ### Run the program
