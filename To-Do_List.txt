@@ -1,3 +1,4 @@
-learn python
+revise python
 make a project
-
+learn sql
+revise c
